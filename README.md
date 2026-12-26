@@ -37,7 +37,7 @@
 ## Quick Start (Windows PowerShell)
 
 ```powershell
-git clone https://github.com/<your-username>/project-echo-echovale.git
+git clone https://github.com/alan732/project-echo-echovale.git
 cd project-echo-echovale
 .\scripts\setup.ps1
 .\scripts\start.ps1
