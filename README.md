@@ -3,9 +3,13 @@
 > **Autonomous 3D Artificial-Life & Civilization Simulation Platform (Features 01–45)**
 
 ![Status](https://img.shields.io/badge/version-1.0.0--ultimate-e8a849)
+![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel)
 ![Features](https://img.shields.io/badge/features-45%2F45-34d399)
 ![Tables](https://img.shields.io/badge/SQLAlchemy%20tables-101-60a5fa)
 ![License](https://img.shields.io/badge/license-MIT-zinc)
+
+**Live Demo:** https://project-echo-echovale.vercel.app  
+**Repository:** https://github.com/alan732/project-echo-echovale
 
 **PROJECT ECHO (`ECHOVALE`)** is a local-first, 3D autonomous artificial-life and civilization simulation platform where you act as the **Observer**. Eight distinct residents (Elias, Mira, Rowan, Aria, Theo, Nora, Silas, and Lyra) live, work, trade, form memories and beliefs, spread rumors, build structures, debate laws, form factions, experience 20 cause-driven emotions, navigate conflicts and diplomacy, and evolve across parallel timelines inside a living procedural Three.js settlement.
 
